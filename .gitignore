@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+.env
+*.sqlite3*
+*.db
+*.log
+.DS_Store
+Thumbs.db
+support-triage/instance/
+support-triage/results/*
+!support-triage/results/policy.json
+!support-triage/results/experiment_protocol.json

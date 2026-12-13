@@ -1,0 +1,6 @@
+* text=auto
+# Preserve the bytes checked by the experiment protocol.
+support-triage/data/*.csv -text
+support-triage/*.py -text
+support-triage/results/*.json -text
+*.jpg binary
